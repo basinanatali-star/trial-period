@@ -1,1 +1,5 @@
 .idea/
+ main.py
+ poetry.lock
+ .project_Natali/
+ zadachi.py
