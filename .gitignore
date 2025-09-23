@@ -1,5 +1,6 @@
-.idea/
+ .idea/
  main.py
  poetry.lock
- .project_Natali/
+ project_Natali/
  zadachi.py
+ pyproject.toml
